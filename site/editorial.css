@@ -7,3 +7,18 @@
 .hero-description,.collection-card>p,.studio-copy>p:not(.eyebrow):not(.photo-credit),.category-hero p:not(.eyebrow),.detail-grid p,.motion-feature-copy>p:not(.eyebrow),.service-hero-copy>p:not(.eyebrow),.service-detail-layout p:not(.photo-credit),.artist-hero p:not(.eyebrow),.contact-info>p,.section-title>p,.store-teaser-bottom>p{font-size:16px}.header nav{font-size:14px}.footer-main>div:not(:first-child)>a{font-size:14px}.collection-card .card-heading h3{line-height:1.1}
 @media(min-width:851px) and (max-width:1150px){.header nav{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+
+.maintenance-credit {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.65rem;
+  color: #e2d4dd;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+.maintenance-credit a { display: inline-block; }
+.maintenance-credit img { display: block; width: 6.5rem; height: auto; }
+.maintenance-credit a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.footer-bottom { align-items: center; flex-wrap: wrap; }
